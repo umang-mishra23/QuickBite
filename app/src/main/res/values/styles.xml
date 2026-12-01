@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.QuickBite" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#1D1930</item>
+        <item name="android:statusBarColor">#1D1930</item>
+        <item name="android:navigationBarColor">#1D1930</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <!-- Keep Android's launch surface visually aligned with the in-app splash,
+             but suppress the extra launcher-logo flash before Compose starts. -->
+        <item name="android:windowSplashScreenBackground">#1D1930</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_transparent</item>
+        <item name="android:windowSplashScreenAnimationDuration">0</item>
+    </style>
+</resources>
