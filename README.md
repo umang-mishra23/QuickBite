@@ -62,7 +62,7 @@ This is a functional **single-device academic app**. Student and canteen-manager
 
 Dependencies are resolved from Google Maven and Maven Central. ZXing Android Embedded `4.3.0` provides the `ScanContract` flow used by the QR scanner. See the [ZXing Android Embedded README](https://github.com/journeyapps/zxing-android-embedded#readme).
 
-## Recommended class presentation walkthrough
+## Recommended walkthrough
 
 1. Register a new account as **Student**.
 2. Select **North Café**, search for a sandwich, add it and add a drink.
